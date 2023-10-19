@@ -18,6 +18,8 @@
 * Los productos creados en los últimos "x" días deben marcarse como nuevos.
 * Si no se encuentran productos después de aplicar un filtro, se mostrará el mensaje "Productos no encontrados."
 * La visualización de los productos debe estar paginada.
+![image](https://github.com/melissagomezgomez/AplicativoWebPasteleriaDeMary/assets/66686067/0e983002-b596-4909-9aba-08669c7502fc)
+
 ## Visualización de algunos productos del día :
 
 * Deben mostrarse 3 productos.
@@ -46,6 +48,8 @@
 * El usuario administrador debe proporcionar un nombre de usuario y contraseña.
 * Si el usuario y la contraseña no son correctos, no se permite el acceso al panel administrativo.
 * En caso de credenciales correctas, se redirigirá al usuario al panel administrativo.
+![image](https://github.com/melissagomezgomez/AplicativoWebPasteleriaDeMary/assets/66686067/2484997a-9279-478a-af17-200cc6f61a67)
+
 ## Visualización de productos en el panel :
 
 * Los productos deben agruparse por la categoría actual del producto.
@@ -53,6 +57,8 @@
 * Las columnas de la tabla deben incluir la foto principal, nombre, precio, activo, fecha de creación y acciones.
 * Debe proporcionarse un icono verde si el producto está activo y uno rojo si está inactivo en la columna "Activo."
 * En caso de que no haya productos para una categoría, se debe mostrar el mensaje "No hay productos de esta categoría."
+![image](https://github.com/melissagomezgomez/AplicativoWebPasteleriaDeMary/assets/66686067/c3106122-3a4c-468d-a0ae-3838e843d000)
+
 ## Creación de productos :
 
 * Debe haber un botón en el panel para agregar productos.
@@ -84,6 +90,8 @@
 ## Eliminación de categorías :
 
 * En la tabla de visualización de categorías en el panel administrativo, debe incluirse un botón para eliminar
+![image](https://github.com/melissagomezgomez/AplicativoWebPasteleriaDeMary/assets/66686067/8ac04524-7b36-4e4e-ae70-5924fb8ae106)
+
 
 
 
