@@ -6,3 +6,5 @@ https://www.canva.com/design/DAFtmIFiOq8/YYKO17_jE4dpzWkFPp4CyQ/edit?utm_content
 
 Link Valorización:
 https://docs.google.com/forms/d/e/1FAIpQLScXHLM942KAFAqmCVykwIsRfW5ZDscuGykkDzyJUynwi7lhTQ/viewform?usp=sf_link
+
+![image](https://github.com/melissagomezgomez/AplicativoWebPasteleriaDeMary/assets/66686067/8104be51-816b-40cf-b7c0-55cbacfe31f2)
